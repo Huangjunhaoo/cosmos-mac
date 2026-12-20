@@ -1,12 +1,27 @@
-# cosmos-mac — 0.16.4-au0.1.15
+# COSMOS for Mac · Standalone 0.16.7 / AU 0.1.25
 
-当前分享版：**0.16.4-au0.1.15**（2026-12-02）。[下载 Mac 分享包](https://github.com/Huangjunhaoo/cosmos-mac/releases/download/v0.16.4-au0.1.15/COSMOS-Standalone-0.16.4-AU-0.1.15-Mac.zip) · [发布页与 SHA-256 校验](https://github.com/Huangjunhaoo/cosmos-mac/releases/tag/v0.16.4-au0.1.15)
+[下载 Mac 分享包](https://github.com/Huangjunhaoo/cosmos-mac/releases/download/v0.16.7-au0.1.25/COSMOS-Standalone-0.16.7-AU-0.1.25-Mac.zip) · [SHA-256 校验文件](https://github.com/Huangjunhaoo/cosmos-mac/releases/download/v0.16.7-au0.1.25/COSMOS-Standalone-0.16.7-AU-0.1.25-Mac.zip.sha256) · [发布说明](https://github.com/Huangjunhaoo/cosmos-mac/releases/tag/v0.16.7-au0.1.25) · [旧版 0.16.4 / 0.1.15](https://github.com/Huangjunhaoo/cosmos-mac/releases/tag/v0.16.4-au0.1.15)
 
-修复 AU 参数回写队列覆盖紧接着恢复的工程/预设状态的问题。AU 升至 0.1.15；Standalone 保持 0.16.4。
+COSMOS 是一款非官方的立体声循环效果器。适用于 macOS 13 及以上。独立版（Build 323）支持 Apple Silicon 和 Intel，AU（Build 328）仅支持 Apple Silicon。两个程序采用本机签名，未经 Apple 公证。
 
-先退出音频宿主，再运行 ZIP 内的 `Install.command`。安装器备份旧程序，只替换软件，不复制或覆盖现有用户预设、槽位或设置。包内工厂预设仅供手动参考。
+## 演奏与控制
 
-本次完整项目源码、构建说明和第三方授权在分享 ZIP 的 **Source** 目录；GitHub 标签自动生成的 Source code 压缩包不是本次修复源码。AU 已在本机安装并通过 auval、签名及二进制核验；51 个已有预设/设置文件核对无变化。未完成所有 DAW、多小时真实演奏验收。
+- 从固件菜单选择「双固件 · DUAL」，在 M、Q、PM、R、PR 中任选两套，也可以两路使用同一套。A、B 共用输入，各自录音、选档和调整参数。
+- 两端都调整了预设面板。AU 保留 39 个公开参数 ID，改进了指示灯刷新和双固件 B 路反向控制。旧 M+Q 预设仍可用。
+- 在 Live 中用 MIDI Map 映射 CC。将 MIDI 轨输出指向音频轨上的 Cosmos AU，匹配接收通道后用 PC 000–127 选预设。空槽保留当前音色。Live 的「数值缩放」接管模式可能忽略第一次映射的 CC 踩踏。启用「跟随 Live 小节」时，请先启动播放再按 REC。
+
+## 安装与回退
+
+**请先把要保留的循环录成音频。重开 AU 不会恢复录音池。** 备份预设库后退出宿主和独立版。完整解压分享包，运行 `Install.command` 安装两端。安装器会备份旧程序并保留预设和设置。仅安装 AU 或回退时，请按包内中文说明操作。旧版本无法读取新版 v6 组合预设。
+
+本版源码与构建说明在分享包的 `Source` 目录。完整解压后可在 Apple Silicon Mac 上进入该目录运行 `zsh build.sh`。构建依赖同一分享包中的程序资源。GitHub 自动生成的源码归档对应历史仓库代码。
+
+## 验证范围
+
+AU 通过 auval。独立测试宿主覆盖 128 个 PC 槽位，Live 12.4.17 隔离静音工程使用虚拟 MIDI 抽测了部分预设和双固件切换。实体踏板、原机湿声及完整演出时长尚未验收。
+
+ZIP SHA-256  
+`551c6aafc6bcc9892077a71b2be2d34808a78657c69bd1a1918a90546546b494`
 
 <details>
 <summary>历史项目说明（其中的版本及下载链接可能已过期）</summary>
