@@ -1,8 +1,10 @@
-# COSMOS for Mac · Standalone 0.16.7 / AU 0.1.25
+# COSMOS for Mac · Standalone 0.16.7 / AU 0.1.27
 
-[下载 Mac 分享包](https://github.com/Huangjunhaoo/cosmos-mac/releases/download/v0.16.7-au0.1.25/COSMOS-Standalone-0.16.7-AU-0.1.25-Mac.zip) · [SHA-256 校验文件](https://github.com/Huangjunhaoo/cosmos-mac/releases/download/v0.16.7-au0.1.25/COSMOS-Standalone-0.16.7-AU-0.1.25-Mac.zip.sha256) · [发布说明](https://github.com/Huangjunhaoo/cosmos-mac/releases/tag/v0.16.7-au0.1.25) · [旧版 0.16.4 / 0.1.15](https://github.com/Huangjunhaoo/cosmos-mac/releases/tag/v0.16.4-au0.1.15)
+[下载 Mac 分享包](https://github.com/Huangjunhaoo/cosmos-mac/releases/download/v0.16.7-au0.1.27/COSMOS-Standalone-0.16.7-AU-0.1.27-Mac.zip) · [SHA-256 校验文件](https://github.com/Huangjunhaoo/cosmos-mac/releases/download/v0.16.7-au0.1.27/COSMOS-Standalone-0.16.7-AU-0.1.27-Mac.zip.sha256) · [发布说明](https://github.com/Huangjunhaoo/cosmos-mac/releases/tag/v0.16.7-au0.1.27) · [旧版 0.16.4 / 0.1.15](https://github.com/Huangjunhaoo/cosmos-mac/releases/tag/v0.16.4-au0.1.15)
 
-COSMOS 是一款非官方的立体声循环效果器。适用于 macOS 13 及以上。独立版（Build 323）支持 Apple Silicon 和 Intel，AU（Build 328）仅支持 Apple Silicon。两个程序采用本机签名，未经 Apple 公证。
+COSMOS 是一款非官方的立体声循环效果器。适用于 macOS 13 及以上。独立版（Build 323）支持 Apple Silicon 和 Intel，AU（Build 330）仅支持 Apple Silicon。两个程序采用本机签名，未经 Apple 公证。
+
+AU 0.1.27 修复了选择空组后重开工程会回到旧组的问题。空组保留当前音色。独立版保持 0.16.7。
 
 ## 演奏与控制
 
@@ -18,10 +20,10 @@ COSMOS 是一款非官方的立体声循环效果器。适用于 macOS 13 及以
 
 ## 验证范围
 
-AU 通过 auval。独立测试宿主覆盖 128 个 PC 槽位，Live 12.4.17 隔离静音工程使用虚拟 MIDI 抽测了部分预设和双固件切换。实体踏板、原机湿声及完整演出时长尚未验收。
+在 44.1、48 和 96 kHz 下，离线宿主验证了 12 次空组及有音色组的工程恢复和 3 次连续切换。实体踏板和 Live 工程未在本次测试范围内。
 
 ZIP SHA-256  
-`551c6aafc6bcc9892077a71b2be2d34808a78657c69bd1a1918a90546546b494`
+`610bb3231d045d9b1a43cd54ed05a1c50e9d6d0b522d675c3f20a1e07684c391`
 
 <details>
 <summary>历史项目说明（其中的版本及下载链接可能已过期）</summary>
